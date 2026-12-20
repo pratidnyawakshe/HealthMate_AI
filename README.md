@@ -6,6 +6,10 @@ HealthMate AI is a healthcare information chatbot developed using Python and Str
 
 The application features a modern healthcare-themed design, interactive chat interface, suggested questions and a healthcare information database.
 
+## 🚀 Live Demo
+
+[Open HealthMate AI](https://pratidnyawakshe-healthmate-ai-app-fiusop.streamlit.app/)
+
 ---
 
 ## 🌟 Features
